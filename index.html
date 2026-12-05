@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VagusPause helps you pause, breathe, and spot fake police, CBI, and digital arrest scam calls in seconds.">
+  <title>VagusPause — Pause Every Panic | Fraud Shield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main help tool</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="VagusPause home">
+        <span class="brand-badge" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">VagusPause</span>
+          <span class="brand-tag">Fraud Shield</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#check-call" class="nav-link">Check a Call</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#practice" class="nav-link">Practice</a>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          id="text-size-toggle"
+          class="btn-utility"
+          aria-pressed="false"
+          title="Switch between normal and extra-large text"
+        >
+          <span class="utility-aa" aria-hidden="true">Aa</span>
+          <span id="text-size-label">Larger Text</span>
+        </button>
+        <a href="#check-call" class="btn-lime-pill btn-nav-cta">
+          Check Call Now <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div id="top" class="hero-shell">
+      <div class="container">
+        <!-- Two-Column Dark Editorial Hero -->
+        <section class="hero-grid" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow">Fraud Shield · Calm Scam Check</p>
+            <h1 id="hero-title" class="hero-headline">
+              Pause Every <em class="hero-accent">Panic</em>
+            </h1>
+            <p class="hero-lead">
+              Fake police, CBI, and "digital arrest" callers try to scare you into acting fast.
+              Take one calm breath, tap what they are saying, and get plain-English steps in seconds.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#check-call" class="btn-lime-pill btn-hero-cta">
+                Check Call Now <span aria-hidden="true">→</span>
+              </a>
+
+              <button
+                type="button"
+                id="breath-btn"
+                class="breath-btn"
+                aria-pressed="false"
+                aria-label="Take a 5-second calm breath"
+              >
+                <span class="breath-ring" aria-hidden="true">
+                  <span class="breath-circle"></span>
+                  <svg class="breath-play-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.5v13l11-6.5-11-6.5z"/>
+                  </svg>
+                </span>
+                <span class="breath-text">
+                  <strong id="breath-title">Take a 5-Second Breath</strong>
+                  <span id="breath-status">Tap for a slow, calm count</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Pure CSS/SVG Glowing Midnight-Blue Centerpiece -->
+          <div class="hero-visual" aria-hidden="true">
+            <div class="shield-orb">
+              <div class="orb-glow"></div>
+              <div class="orb-ring orb-ring-outer"></div>
+              <div class="orb-ring orb-ring-mid"></div>
+              <div class="orb-ring orb-ring-inner"></div>
+              <svg class="orb-svg" viewBox="0 0 320 320" fill="none">
+                <defs>
+                  <radialGradient id="orbCoreGrad" cx="50%" cy="45%" r="55%">
+                    <stop offset="0%" stop-color="#274E8E" stop-opacity="0.72"/>
+                    <stop offset="65%" stop-color="#0E1B36" stop-opacity="0.9"/>
+                    <stop offset="100%" stop-color="#07090E" stop-opacity="0"/>
+                  </radialGradient>
+                  <linearGradient id="pulseStroke" x1="20" y1="160" x2="300" y2="160" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#3867B8" stop-opacity="0"/>
+                    <stop offset="30%" stop-color="#6EA3FF" stop-opacity="0.8"/>
+                    <stop offset="50%" stop-color="#D8FF2A" stop-opacity="1"/>
+                    <stop offset="70%" stop-color="#6EA3FF" stop-opacity="0.8"/>
+                    <stop offset="100%" stop-color="#3867B8" stop-opacity="0"/>
+                  </linearGradient>
+                  <filter id="limeGlow" x="-30%" y="-30%" width="160%" height="160%">
+                    <feGaussianBlur stdDeviation="4" result="blur"/>
+                    <feMerge>
+                      <feMergeNode in="blur"/>
+                      <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                  </filter>
+                </defs>
+                <circle cx="160" cy="160" r="128" fill="url(#orbCoreGrad)"/>
+                <circle cx="160" cy="160" r="127" stroke="rgba(143,155,179,0.22)" stroke-width="1"/>
+                <circle cx="160" cy="160" r="94" stroke="rgba(110,163,255,0.24)" stroke-width="1" stroke-dasharray="4 6"/>
+                <!-- Calm Pulse Wave -->
+                <path
+                  class="pulse-wave"
+                  d="M24 164 C66 164, 78 164, 96 164 C108 164, 114 134, 126 134 C138 134, 144 192, 160 192 C176 192, 182 126, 194 126 C206 126, 212 164, 224 164 C242 164, 254 164, 296 164"
+                  stroke="url(#pulseStroke)"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  filter="url(#limeGlow)"
+                />
+                <!-- Central Protective Shield -->
+                <g transform="translate(116, 108)" filter="url(#limeGlow)">
+                  <path
+                    d="M44 4L80 18V46C80 71 64.5 91.5 44 99C23.5 91.5 8 71 8 46V18L44 4Z"
+                    fill="#0B1324"
+                    fill-opacity="0.92"
+                    stroke="#D8FF2A"
+                    stroke-width="2.4"
+                  />
+                  <path
+                    d="M30 51L40 61L60 40"
+                    stroke="#D8FF2A"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </g>
+              </svg>
+              <div class="orb-caption">
+                <span class="orb-dot"></span>
+                <span>Break "The Hook" in seconds</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3-Column Bottom Key-Facts Bar -->
+        <section id="how-it-works" class="facts-bar" aria-label="How VagusPause works">
+          <div class="fact-item">
+            <span class="fact-stat">0s</span>
+            <div class="fact-body">
+              <strong class="fact-title">Instant Check</strong>
+              <p class="fact-desc">Tap a call situation or paste what they said to see clear next steps right away.</p>
+            </div>
+          </div>
+
+          <div class="fact-item">
+            <span class="fact-stat">100%</span>
+            <div class="fact-body">
+              <strong class="fact-title">Private On-Device</strong>
+              <p class="fact-desc">Runs completely in your browser with zero tracking, zero servers, and no API keys.</p>
+            </div>
+          </div>
+
+          <div class="fact-item">
+            <span class="fact-stat">1930</span>
+            <div class="fact-body">
+              <strong class="fact-title">Official Helpline</strong>
+              <p class="fact-desc">Direct cyber-crime verification guidance plus a calm script to read aloud or show nearby.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="container main-stack">
+      <!-- 15-Second Nervous-System Reset Drawer / Card -->
+      <section id="nervous-reset" class="reset-card" aria-labelledby="reset-heading">
+        <div class="reset-header">
+          <div>
+            <p class="eyebrow">Calm First · 15-Second Nervous-System Reset</p>
+            <h2 id="reset-heading" class="reset-title">Steady your body before you respond</h2>
+            <p class="section-hint">
+              Scammers count on fight-or-flight panic. Choose one quick 15-second reset below before reading or replying.
+            </p>
+          </div>
+          <button
+            type="button"
+            id="reset-drawer-toggle"
+            class="btn-secondary reset-toggle-btn"
+            aria-expanded="true"
+            aria-controls="reset-drawer-body"
+          >
+            Hide Reset
+          </button>
+        </div>
+
+        <div id="reset-drawer-body" class="reset-body">
+          <div class="reset-tabs" role="tablist" aria-label="15-second reset options">
+            <button
+              type="button"
+              id="tab-sigh"
+              class="reset-tab-btn"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-sigh"
+            >
+              <span class="reset-tab-num" aria-hidden="true">1</span>
+              <span>Physiological Sigh</span>
+            </button>
+            <button
+              type="button"
+              id="tab-grounding"
+              class="reset-tab-btn"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-grounding"
+            >
+              <span class="reset-tab-num" aria-hidden="true">2</span>
+              <span>Quick Grounding Check</span>
+            </button>
+          </div>
+
+          <div
+            id="panel-sigh"
+            class="reset-panel"
+            role="tabpanel"
+            aria-labelledby="tab-sigh"
+          >
+            <div class="sigh-layout">
+              <div class="sigh-visual" aria-hidden="true">
+                <div class="sigh-orb" id="sigh-orb">
+                  <span class="sigh-orb-core"></span>
+                  <span class="sigh-round-badge" id="sigh-round-badge">15s</span>
+                </div>
+              </div>
+              <div class="sigh-content">
+                <h3>Physiological Sigh (Repeat 2–3 Times)</h3>
+                <p class="reset-desc">
+                  Take <strong>two short inhales through your nose</strong> (one main breath, then a quick top-up sip of air), followed by <strong>one long, slow exhale through your mouth</strong>. Repeating this 2–3 times quickly lowers fight-or-flight tension.
+                </p>
+                <p id="sigh-live-cue" class="sigh-cue" role="status" aria-live="polite">
+                  Ready when you are — tap below for a gentle 15-second guide.
+                </p>
+                <div class="reset-actions">
+                  <button type="button" id="sigh-start-btn" class="btn-lime-pill">
+                    Start 15s Guided Sigh
+                  </button>
+                  <button type="button" id="sigh-stop-btn" class="btn-secondary" hidden>
+                    Stop
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            id="panel-grounding"
+            class="reset-panel"
+            role="tabpanel"
+            aria-labelledby="tab-grounding"
+            hidden
+          >
+            <h3>Quick Grounding Check (3 Anchors)</h3>
+            <p class="reset-desc">
+              Tap each step below as you do it — slowing down breaks the caller's urgency spell.
+            </p>
+            <ul class="grounding-list" id="grounding-list">
+              <li>
+                <button type="button" class="grounding-item-btn" aria-pressed="false">
+                  <span class="grounding-check" aria-hidden="true"></span>
+                  <span class="grounding-copy">
+                    <strong>1. Look around the room</strong>
+                    <span>Notice 3 everyday objects near you to remind your nervous system that you are safe in your own space.</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="grounding-item-btn" aria-pressed="false">
+                  <span class="grounding-check" aria-hidden="true"></span>
+                  <span class="grounding-copy">
+                    <strong>2. Put both feet flat on the floor</strong>
+                    <span>Uncross your legs, drop your shoulders, and feel the solid floor beneath you.</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="grounding-item-btn" aria-pressed="false">
+                  <span class="grounding-check" aria-hidden="true"></span>
+                  <span class="grounding-copy">
+                    <strong>3. Check with a trusted family member before acting</strong>
+                    <span>Mute or end the call and speak to a spouse, child, parent, or neighbor before sharing any details or money.</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+            <div class="grounding-footer">
+              <p id="grounding-status" class="sigh-cue" role="status" aria-live="polite">
+                Tap each anchor as you complete it (0 of 3 done).
+              </p>
+              <button type="button" id="grounding-reset-btn" class="btn-small">
+                Reset Checklist
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick-Tap Stressful Call Situations + Paste/Type Box -->
+      <section id="check-call" class="checker-section" aria-labelledby="quick-tap-heading">
+        <div class="section-header">
+          <p class="eyebrow">Step 1 · Quick Check</p>
+          <h2 id="quick-tap-heading">Tap what is happening on the call</h2>
+          <p class="section-hint">One tap explains why it is a trap and gives you a calm script to read aloud.</p>
+        </div>
+
+        <div class="quick-tap-grid" role="group" aria-label="Common stressful call situations">
+          <button
+            type="button"
+            class="quick-btn"
+            data-preset="digital_arrest"
+            aria-pressed="false"
+          >
+            <span class="quick-btn-icon" aria-hidden="true">📹</span>
+            <span class="quick-btn-body">
+              <span class="quick-btn-title">Caller says I am under digital arrest</span>
+              <span class="quick-btn-sub">Asks you to stay on video call, Skype, or WhatsApp</span>
+            </span>
+            <span class="quick-btn-arrow" aria-hidden="true">→</span>
+          </button>
+
+          <button
+            type="button"
+            class="quick-btn"
+            data-preset="secrecy"
+            aria-pressed="false"
+          >
+            <span class="quick-btn-icon" aria-hidden="true">🤫</span>
+            <span class="quick-btn-body">
+              <span class="quick-btn-title">Caller says do not hang up or tell family</span>
+              <span class="quick-btn-sub">Says it is secret or warns you not to talk to anyone</span>
+            </span>
+            <span class="quick-btn-arrow" aria-hidden="true">→</span>
+          </button>
+
+          <button
+            type="button"
+            class="quick-btn"
+            data-preset="parcel_threat"
+            aria-pressed="false"
+          >
+            <span class="quick-btn-icon" aria-hidden="true">📦</span>
+            <span class="quick-btn-body">
+              <span class="quick-btn-title">Caller threatens police or bank action over a parcel/case</span>
+              <span class="quick-btn-sub">Mentions CBI, police, customs, drugs, Aadhaar, or frozen account</span>
+            </span>
+            <span class="quick-btn-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <form id="custom-check-form" class="custom-input-card" novalidate>
+          <label for="caller-text" class="input-label">
+            Or type or paste what the caller said
+          </label>
+          <p class="input-help" id="caller-text-help">
+            Everything stays private on your device. Nothing is sent anywhere.
+          </p>
+          <textarea
+            id="caller-text"
+            name="callerText"
+            rows="3"
+            aria-describedby="caller-text-help"
+            placeholder='Example: "This is CBI Mumbai. A parcel in your name has illegal items. Do not hang up or tell your family."'
+          ></textarea>
+          <div class="input-actions">
+            <button type="submit" class="btn-lime-pill">
+              Check What They Said <span aria-hidden="true">→</span>
+            </button>
+            <button type="button" id="clear-input-btn" class="btn-secondary">
+              Clear
+            </button>
+          </div>
+          <p id="input-error" class="input-error" role="alert" hidden></p>
+        </form>
+      </section>
+
+      <!-- Instant Clear Response Card -->
+      <section
+        id="response-section"
+        class="response-section"
+        aria-live="polite"
+        aria-labelledby="response-heading"
+        hidden
+      >
+        <div class="response-card" id="response-card" tabindex="-1">
+          <div class="response-banner">
+            <div class="response-badge" id="response-badge">SCAM HOOK DETECTED · PAUSE &amp; HANG UP</div>
+            <h2 id="response-heading" class="response-title">Stop and breathe. This is a scam trick.</h2>
+            <p id="response-summary" class="response-summary"></p>
+            <div id="detected-hooks-wrap" class="detected-hooks" hidden>
+              <span class="hooks-label">Hooks spotted in your message:</span>
+              <ul id="detected-hooks-list" class="hooks-pills"></ul>
+            </div>
+          </div>
+
+          <div class="response-grid">
+            <!-- Red Flags / Safe Checks -->
+            <div class="panel panel-flag" id="flag-panel">
+              <h3 class="panel-title" id="flag-panel-title">
+                <span aria-hidden="true">⚠️</span> Why this is a red flag
+              </h3>
+              <ul id="red-flags-list" class="flag-list"></ul>
+            </div>
+
+            <!-- Numbered Action Steps -->
+            <div class="panel panel-steps">
+              <h3 class="panel-title">
+                <span aria-hidden="true">✅</span> What to do right now
+              </h3>
+              <ol id="action-steps-list" class="steps-list"></ol>
+            </div>
+          </div>
+
+          <!-- Calm Script to Read Aloud or Show Someone Nearby -->
+          <div class="script-panel" aria-labelledby="script-heading">
+            <div class="script-header">
+              <h3 id="script-heading" class="panel-title">
+                <span aria-hidden="true">💬</span> Calm script to read aloud or show someone nearby
+              </h3>
+              <div class="script-tools">
+                <button type="button" id="speak-script-btn" class="btn-small">
+                  🔊 Read Aloud
+                </button>
+                <button type="button" id="copy-script-btn" class="btn-small">
+                  📋 Copy Script
+                </button>
+                <button type="button" id="fullscreen-script-btn" class="btn-small btn-small-accent">
+                  🔍 Show Big Screen
+                </button>
+              </div>
+            </div>
+
+            <blockquote id="calm-script-quote" class="script-quote"></blockquote>
+
+            <div class="nearby-note">
+              <strong>Need help right now?</strong> Mute the call or hang up, and show this box to a family member, neighbor, or shopkeeper nearby:
+              <p id="nearby-card-text" class="nearby-card-text">
+                "Someone on the phone is scaring me with fake police or bank threats. Please help me hang up and call a trusted family member."
+              </p>
+            </div>
+            <p id="script-feedback" class="script-feedback" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="official-bar">
+            <div>
+              <strong>Real help if you already shared details or money:</strong>
+              Call the National Cyber Crime Helpline at <strong class="tel-highlight">1930</strong> (India) or report at <strong>cybercrime.gov.in</strong>. In other countries, call your local police non-emergency number or the number on the back of your bank card.
+            </div>
+            <button type="button" id="reset-response-btn" class="btn-secondary">
+              Check Another Call
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Practice & Spot the Hook Section -->
+      <section id="practice" class="practice-section" aria-labelledby="practice-heading">
+        <div class="section-header">
+          <p class="eyebrow">Practice when you are calm</p>
+          <h2 id="practice-heading">Practice &amp; Spot the Hook (3 Sample Scenarios)</h2>
+          <p class="section-hint">
+            Scammers use an emotional "Hook" (fear, secrecy, or urgency) in the first 30 seconds. Click any sample below to spot the trick or test it in VagusPause right away.
+          </p>
+        </div>
+
+        <div id="scenarios-grid" class="scenarios-grid">
+          <!-- Rendered by app.js -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>VagusPause</strong> · Built for the <strong>Fraud Shield</strong> challenge to stop AI-powered and fake-authority "digital arrest" scams.
+      </p>
+      <p class="footer-note">
+        100% browser-based · Zero tracking · No API keys · Always verify through official numbers you look up yourself.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Big Script Modal -->
+  <div
+    id="script-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-card">
+      <div class="modal-top">
+        <span id="modal-title" class="modal-label">Show This Screen or Read Aloud</span>
+        <button type="button" id="close-modal-btn" class="btn-secondary" aria-label="Close big screen view">
+          ✕ Close
+        </button>
+      </div>
+      <p id="modal-script-text" class="modal-script-text"></p>
+      <div class="modal-sub">
+        <strong>For someone nearby:</strong>
+        <span id="modal-nearby-text"></span>
+      </div>
+      <div class="modal-actions">
+        <button type="button" id="modal-speak-btn" class="btn-lime-pill">
+          🔊 Read Aloud Slowly
+        </button>
+        <button type="button" id="modal-done-btn" class="btn-secondary">
+          Back to VagusPause
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
